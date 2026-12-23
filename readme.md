@@ -156,6 +156,7 @@ These are mods that have been created with or ported to Fabric.
 - [Vanilla Hammers](https://minecraft.curseforge.com/projects/vanilla-hammers): Adds in 9 new hammers to the game based on vanilla materials.
 - [Vanilla Toolsets](https://minecraft.curseforge.com/projects/vanilla-toolsets): Adds in new armor & tool sets based on vanilla materials.
 - [VariablePaxels](https://minecraft.curseforge.com/projects/variablepaxels): The classic multitool, now on Fabric.
+- [Villagers: Repurposed](https://github.com/cvvluis/Villager-Repurposed): A Fabric mod for organic village development, resource-driven construction and villager routines.
 - [While We Wait](https://minecraft.curseforge.com/projects/whilewewait): Just a little something while you wait
 - [Word Ping](https://minecraft.curseforge.com/projects/word-ping): Get pinged when your name is typed in chat.
 
